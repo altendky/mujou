@@ -58,7 +58,7 @@ serde_json = "1"
 clap = { version = "4", features = ["derive"] }
 
 # Geometry, spatial indexing, graph algorithms
-geo = "0.33"
+geo = "0.34"
 rstar = "0.14"
 petgraph = "0.8"
 
