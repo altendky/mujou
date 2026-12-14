@@ -121,38 +121,38 @@ url_api = "https://api.github.com/repos/taiki-e/cargo-llvm-cov/releases/assets/8
 provenance = "github-attestations"
 
 [[tools."github:DioxusLabs/dioxus"]]
-version = "0.7.11"
+version = "0.7.12"
 backend = "github:DioxusLabs/dioxus"
 
 [tools."github:DioxusLabs/dioxus"."platforms.linux-arm64"]
-checksum = "sha256:be478ffa02973a11dae486f2b08eb303a93a743edbbf86555f8513623a0a8b90"
+checksum = "sha256:4e624bfa5aa01814b184d84c940fa9853f53fb09f858a16375b47de2c80c5037"
 checksum_source = "mise-versions"
-url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.11/dx-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/801369697"
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/860546078"
 
 [tools."github:DioxusLabs/dioxus"."platforms.linux-x64"]
-checksum = "sha256:44c195b7e73951c722ca0a87d6acef2b7ccf2cb7910fbb8cd1f0f7fd9f15cf04"
+checksum = "sha256:3b69ca89fee16282f3486a87e5f0fa6e2eb3e44f4fc72f0ac38dae5b86a20dcb"
 checksum_source = "mise-versions"
-url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.11/dx-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/801369645"
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/860546957"
 
 [tools."github:DioxusLabs/dioxus"."platforms.macos-arm64"]
-checksum = "sha256:7175329ce5531c7bc8a0bcd4ff1b09810dc8dab38f4c3fc02ff9c00a107f4132"
+checksum = "sha256:02c02abcd10349756dac85b6413c51b19dd9835392a1a367a7ad49f4f38ba55f"
 checksum_source = "mise-versions"
-url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.11/dx-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/801380740"
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/860572082"
 
 [tools."github:DioxusLabs/dioxus"."platforms.macos-x64"]
-checksum = "sha256:a2f54e2c44919508b1548d44da17e1a1d8f2c99d5ba51d10195b6dd7e617d85a"
+checksum = "sha256:86a8cbe06e785a7a2bf0376d0948fd666c8e835f4744a8240dbe55237b4486b3"
 checksum_source = "mise-versions"
-url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.11/dx-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/801397412"
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/860602897"
 
 [tools."github:DioxusLabs/dioxus"."platforms.windows-x64"]
-checksum = "sha256:a0a102ccaeae46229fb5f26bc2aa6571eab639e676d91569276120f95f9031b4"
+checksum = "sha256:62a57606ada63ede602ff42261f0912e55c02a6c48139e77f9bdac1921b33716"
 checksum_source = "mise-versions"
-url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.11/dx-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/801385777"
+url = "https://github.com/DioxusLabs/dioxus/releases/download/v0.7.12/dx-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/DioxusLabs/dioxus/releases/assets/860586554"
 
 [[tools."github:nextest-rs/nextest"]]
 version = "0.9.152"
