@@ -53,38 +53,38 @@ url = "https://github.com/rust-lang/mdBook/releases/download/v0.5.4/mdbook-v0.5.
 url_api = "https://api.github.com/repos/rust-lang/mdBook/releases/assets/468210971"
 
 [[tools."aqua:rustwasm/wasm-pack"]]
-version = "0.15.1"
+version = "0.15.2"
 backend = "aqua:rustwasm/wasm-pack"
 
 [tools."aqua:rustwasm/wasm-pack"."platforms.linux-arm64"]
-checksum = "sha256:7004853c7925ae1984033b5f25866ec604bbc921ef956d5e6c5595bc5af6d30c"
+checksum = "sha256:67add01f837e0f1596606dd03aa7ff923dbc66abc2504ae2b480c31d6702307a"
 checksum_source = "mise-versions"
-url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/691077493"
+url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/892109169"
 
 [tools."aqua:rustwasm/wasm-pack"."platforms.linux-x64"]
-checksum = "sha256:410101009739b9d01c7d5affaaad6e9c9a24b4cba6791a4805db8e89b9bf7af2"
+checksum = "sha256:2de6f571dc0dcaa5e141930310b2ac63be16d93712f74897c110399a16203adf"
 checksum_source = "mise-versions"
-url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/691077448"
+url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/892109111"
 
 [tools."aqua:rustwasm/wasm-pack"."platforms.macos-arm64"]
-checksum = "sha256:bcaf2a418ae39c874b072ea122fec58e11970862cbd8fd4eca2f00a17f76c536"
+checksum = "sha256:c8a41df50f9ae19ebc4eb61bbfcfc4669259c84c254bbcd815824ea229dfcb5a"
 checksum_source = "mise-versions"
-url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/691077688"
+url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/892109718"
 
 [tools."aqua:rustwasm/wasm-pack"."platforms.macos-x64"]
-checksum = "sha256:9387715ad345a1fe58751d60c80f49d9139957540728bafd0668d005a37cef62"
+checksum = "sha256:f04cf7e055c6aba1b25ceca082db4469d553e8a58adb1491b3c7b86394dcc721"
 checksum_source = "mise-versions"
-url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/691077649"
+url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/892109604"
 
 [tools."aqua:rustwasm/wasm-pack"."platforms.windows-x64"]
-checksum = "sha256:80afe1f95aaa3f7442917c4457c8316bd1a383c1f27eb0e40601ff3ee3217583"
+checksum = "sha256:654ec99ea00e815f9558d470ea1170e83f5e76c95cdc87ea7aef499e38099947"
 checksum_source = "mise-versions"
-url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/691077516"
+url = "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/wasm-bindgen/wasm-pack/releases/assets/892109270"
 
 [[tools."aqua:taiki-e/cargo-llvm-cov"]]
 version = "0.9.4"
